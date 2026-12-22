@@ -121,14 +121,9 @@ a{color:var(--blue);text-decoration:none}
  transition:transform .15s,background .15s,border-color .15s;
 }
 a.store-btn:hover{transform:translateY(-2px);background:rgba(7,13,34,.92);border-color:rgba(255,211,77,.65)}
-.store-btn.is-soon{
- background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);
- color:rgba(255,255,255,.72);cursor:default;box-shadow:none;
-}
 .store-btn svg{width:26px;height:26px;flex:none}
 .store-btn .sb-txt{display:flex;flex-direction:column;text-align:left;line-height:1.18}
 .store-btn .sb-sub{font-size:11px;font-weight:600;color:rgba(215,225,255,.78);letter-spacing:.01em}
-.store-btn.is-soon .sb-sub{color:var(--gold2);opacity:.9}
 .store-btn .sb-name{font-size:16px;font-weight:800;letter-spacing:-.01em}
 
 .hero-visual{
@@ -370,12 +365,12 @@ dialog#lightbox::backdrop{background:rgba(9,14,34,.82);backdrop-filter:blur(4px)
      </svg>
      <span class="sb-txt"><span class="sb-sub">Android · Google Play</span><span class="sb-name">Play 스토어</span></span>
     </a>
-    <span class="store-btn is-soon" role="button" aria-disabled="true" title="iOS App Store 출시 준비 중">
+    <a class="store-btn" href="https://apps.apple.com/kr/app/id6848938169" target="_blank" rel="noopener">
      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M16.365 12.53c-.02-2.01 1.64-2.98 1.715-3.03-.94-1.37-2.4-1.55-2.91-1.57-1.22-.13-2.41.73-3.04.73-.63 0-1.59-.71-2.62-.69-1.34.02-2.58.78-3.27 1.98-1.41 2.44-.36 6.05.99 8.03.67.97 1.46 2.06 2.5 2.02 1.01-.04 1.39-.65 2.61-.65 1.21 0 1.56.65 2.62.63 1.08-.02 1.76-.99 2.42-1.96.77-1.12 1.08-2.21 1.1-2.27-.02-.01-2.09-.8-2.11-3.22zM14.37 6.62c.55-.67.92-1.6.82-2.53-.79.03-1.76.53-2.32 1.19-.5.58-.95 1.53-.83 2.43.89.07 1.79-.44 2.33-1.09z"/>
      </svg>
-     <span class="sb-txt"><span class="sb-sub">iOS · 출시 예정</span><span class="sb-name">App Store</span></span>
-    </span>
+     <span class="sb-txt"><span class="sb-sub">iOS · 다운로드</span><span class="sb-name">App Store</span></span>
+    </a>
    </div>
   </div>
   <div class="hero-visual">
